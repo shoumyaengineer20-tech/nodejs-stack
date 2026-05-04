@@ -1,0 +1,1 @@
+const REFERENCE_REGEX = /^[A-Za-z0-9]{12}$/;
