@@ -1,0 +1,5 @@
+const input = ['a', 'b', 'c', 'a', 'b', 'd'];
+
+const result = removeDuplicateChars(input);
+
+console.log(result); // ['a', 'b', 'c', 'd']
